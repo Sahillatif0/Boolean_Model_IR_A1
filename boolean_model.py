@@ -370,8 +370,8 @@ def parse_queries_file(queries_text):
 
 
 def main():
-    
-    ir_path = r"e:\UNI\SEM6\IR"
+
+    ir_path = os.path.dirname(os.path.abspath(__file__))
     speeches_dir = os.path.join(ir_path, "Trump Speechs")
     stopwords_file = os.path.join(ir_path, "Stopword-List.txt")
     queries_file = os.path.join(ir_path, "Querry List.txt")
